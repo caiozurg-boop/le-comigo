@@ -57,6 +57,10 @@ h3{font-size:19px;line-height:1.3;font-weight:700;margin-bottom:6px}
 .lead{font-size:clamp(17px,2.2vw,20px);color:color-mix(in srgb,var(--esc) 78%,#fff);margin:16px 0 26px}
 .dark .lead{color:rgba(255,255,255,.82)}
 .hl{color:var(--cor)}
+.foto{display:block;width:100%;height:auto;border-radius:var(--r);box-shadow:0 18px 40px rgba(0,0,0,.16)}
+.foto-sec{margin:22px 0 26px}
+.hero-foto{position:relative;margin-bottom:26px}
+.hero-foto .kit-mini{position:absolute;left:-22px;bottom:-30px;width:46%;filter:drop-shadow(0 10px 18px rgba(0,0,0,.25))}
 .hero{padding:38px 0 56px;background:linear-gradient(180deg,var(--fundo),#fff)}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--cta);color:#fff;font-weight:800;font-size:18px;text-decoration:none;padding:18px 30px;border-radius:14px;box-shadow:0 10px 24px color-mix(in srgb,var(--cta) 38%,transparent);transition:transform .15s,box-shadow .15s;text-align:center;line-height:1.25}
@@ -115,6 +119,7 @@ footer a{color:#c9d1de;margin:0 8px}
  section{padding:48px 0}
  .hero-grid,.grid2,.grid3{grid-template-columns:1fr}
  .hero-img{order:-1;max-width:440px;margin:0 auto}
+ .hero-foto .kit-mini{left:-4px;bottom:-18px}
  .dentro{grid-template-columns:1fr 1fr}
  .bonus{grid-template-columns:90px 1fr;gap:14px}
  .garantia{grid-template-columns:1fr;text-align:center;justify-items:center}
@@ -134,15 +139,17 @@ footer a{color:#c9d1de;margin:0 8px}
   <a class="btn " data-checkout href="https://pay.cakto.com.br/nqg9y6v">Quero o Lê Comigo agora</a>
   <div class="mini"><span>15 min por dia</span><span>Para imprimir em casa</span><span>Garantia de 7 dias</span></div>
  </div>
- <div class="hero-img"><img src="assets/hero.webp" alt="Lê Comigo: páginas reais do material" width="1200" height="1000" fetchpriority="high"></div>
+ <div class="hero-img hero-foto"><img class="foto" src="assets/foto-hero.webp" alt="Mãe e filha praticando sílabas juntas na mesa da cozinha" width="900" height="900" fetchpriority="high"><img class="kit-mini" src="assets/hero.webp" alt="Lê Comigo: páginas reais do material" width="1200" height="1000"></div>
 </div></section>
 <section><div class="wrap narrow reveal">
  <span class="kicker">Se isso acontece aí</span><h2>A hora de ler virou uma briga?</h2>
+ <img class="foto foto-sec" src="assets/foto-dor.webp" alt="Criança frustrada na hora da lição de casa, com a mãe preocupada ao lado" width="1200" height="800" loading="lazy">
  <div class="card"><div class="dor"><i>✕</i><div>Ele sabe o nome das letras, mas trava na hora de juntar: "eme... a..." e não sai o "ma".</div></div><div class="dor"><i>✕</i><div>Chuta a palavra pelo desenho ou pela primeira letra.</div></div><div class="dor"><i>✕</i><div>Fica nervoso, diz que não sabe, chora ou foge da lição.</div></div><div class="dor"><i>✕</i><div>Você não sabe por onde começar e tem medo de ensinar errado.</div></div><div class="dor"><i>✕</i><div>A professora já comentou que ele está atrás da turma.</div></div></div>
  <p class="lead mt">Na maioria das vezes, o problema não é a criança. É que ela aprendeu o <b>nome</b> das letras ("eme", "pê") e não o <b>som</b> delas ("mmm", "p"). Com nomes não dá para ler. Com sons, dá.</p>
 </div></section>
 <section class="alt"><div class="wrap reveal">
  <div class="narrow c"><span class="kicker">O método</span><h2>Som → Sílaba → Palavra: o caminho mais curto até a leitura</h2><p class="lead">Cada dia apresenta um som novo e só usa palavras com as letras que a criança já viu. Ela nunca encontra uma letra desconhecida, por isso não se frustra, e a cada dia sente que conseguiu.</p></div>
+ <div class="narrow"><img class="foto foto-sec" src="assets/foto-desejo.webp" alt="Menino lendo um livrinho sozinho no sofá, com a mãe sorrindo ao fundo" width="1200" height="800" loading="lazy"></div>
  <div class="grid3 mt"><div class="card"><h3>1. O som primeiro</h3><p>"mmm" + "a" = "ma". A criança entende por que as letras se juntam, em vez de decorar.</p></div><div class="card"><h3>2. Passos pequenos</h3><p>Uma letra nova por dia e revisões a cada semana. Nada de pular etapas.</p></div><div class="card"><h3>3. Brincando</h3><p>Toda missão tem uma brincadeira de 5 minutos: pescaria de sílabas, vendinha, detetive do som.</p></div></div>
 </div></section>
 <section><div class="wrap narrow reveal">
